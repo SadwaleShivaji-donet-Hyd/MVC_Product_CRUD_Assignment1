@@ -1,0 +1,22 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model Product
+<h2>Delete Employee</h2>
+<h4>Are you sure you want to delete this Product?</h4>
+<div class="form-group">
+    <label>Car Name:</label>
+    <p>@Model.Name</p>
+</div>
+
+<div class="form-group">
+    <label>Price:</label>
+    <p>@Model.Price</p>
+</div>
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a class="btn btn-secondary" href="/Car">Cancel</a>
+</form>
